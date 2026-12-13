@@ -616,6 +616,7 @@ class Settings {
 				'options' => array(
 					'blank'       => esc_html__( 'Blank output', 'contextual-related-posts' ),
 					'custom_text' => esc_html__( 'Display custom text', 'contextual-related-posts' ),
+					'fallback'    => esc_html__( 'Show recent posts of the same post type', 'contextual-related-posts' ),
 				),
 			),
 			'blank_output_text'     => array(
@@ -2191,7 +2192,7 @@ class Settings {
 		if ( false !== strpos( $file, 'contextual-related-posts.php' ) ) {
 			$new_links = array(
 				'support'    => '<a href = "https://wordpress.org/support/plugin/contextual-related-posts">' . esc_html__( 'Support', 'contextual-related-posts' ) . '</a>',
-				'donate'     => '<a href = "https://wzn.io/donate-wz">' . esc_html__( 'Donate', 'contextual-related-posts' ) . '</a>',
+				'donate'     => '<a href = "https://webberzone.com/go/donate-wz">' . esc_html__( 'Donate', 'contextual-related-posts' ) . '</a>',
 				'contribute' => '<a href = "https://github.com/WebberZone/contextual-related-posts">' . esc_html__( 'Contribute', 'contextual-related-posts' ) . '</a>',
 			);
 
